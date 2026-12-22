@@ -28,6 +28,7 @@ export default function updateTable(){
         intialInvestment, annualInvestment,
         expectedReturn, duration,
         handleInitialInvestment, handleAnnualInvestment,
-        handleExpectedReturn, handleDuration
+        handleExpectedReturn, handleDuration,
+        results
     };
 }

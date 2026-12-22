@@ -1,20 +1,19 @@
 import updateTable from '../Calculations/UpdateTable';
 import './Table.css';
+import Results from '../Results/results.jsx';
 
 export default function(){
 
   const{
-    intialInvestment,
-    annualInvestment,
-    expectedReturn,
-    duration,
-    handleInitialInvestment,
-    handleAnnualInvestment,
-    handleExpectedReturn,
-    handleDuration
+    intialInvestment, annualInvestment,
+    expectedReturn, duration,
+    handleInitialInvestment, handleAnnualInvestment,
+    handleExpectedReturn, handleDuration,
+    results
   } = updateTable();
 
     return(
+      <>
     <div className="investTable">
         <div className='top'>
           <div>
@@ -43,9 +42,12 @@ export default function(){
             <input type="number" value={duration} onChange={handleDuration}/>
           </div>
         </div>
-        
-
     </div>
+
+    <Results results={results} />
+    </>
     );
+
+    
 }
 
