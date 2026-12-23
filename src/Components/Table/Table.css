@@ -1,3 +1,34 @@
 .investTable{
-    border: 10px solid black;
+    background: linear-gradient(to bottom, #21863f, #44cd69);
+    border-radius: 8px;
+    width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+.top, .bottom{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.investTable label{
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.investTable input{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid lightgreen;
+    border-radius: 4px;
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+}
+
+body{
+    background: linear-gradient(to bottom, black, #19262e);
+    min-height: 100vh;
 }

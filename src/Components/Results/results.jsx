@@ -1,3 +1,5 @@
+import './Results.css';
+
 export default function Results({results}){
     let rows = [];
 
@@ -7,10 +9,10 @@ export default function Results({results}){
         rows = [...rows, (
             <tr key={result.i}>
                 <td> {result.i} </td>
-                <td> ${result.investmentValue.toFixed(2)} </td>
-                <td> ${result.yearlyInterest.toFixed(2)} </td>
-                <td> ${result.totalInterest.toFixed(2)} </td>
-                <td> ${result.investedCapital.toFixed(2)} </td>
+                <td> ${result.investmentValue.toFixed(0)} </td>
+                <td> ${result.yearlyInterest.toFixed(0)} </td>
+                <td> ${result.totalInterest.toFixed(0)} </td>
+                <td> ${result.investedCapital.toFixed(0)} </td>
             </tr>
         )];
     }
@@ -21,7 +23,7 @@ export default function Results({results}){
                 <tr>
                     <th>Year</th>
                     <th>Investment Value</th>
-                    <th>Interets (Year)</th>
+                    <th>Interest (Year)</th>
                     <th>Total Interest</th>
                     <th>Invested Capital</th>
                 </tr>
